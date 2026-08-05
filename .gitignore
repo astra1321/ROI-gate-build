@@ -1,0 +1,45 @@
+# Vivado generated outputs
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.jou
+*.log
+*.str
+*.dcp
+.Xil/
+
+# Vitis and Vitis HLS generated outputs
+/hls/*_hls/*_hls/
+**/build/
+**/export/
+**/logs/
+**/reports/
+**/_ide/
+**/.theia/
+**/.autopilot/
+**/hls/impl/
+**/hls/sim/
+**/hls/syn/
+**/hls/csim/
+**/*.hlsrun_*
+compile_commands.json
+.lock
+.peers.ini
+
+# Test data and local runtime files
+*.avi
+*.mp4
+*.xclbin
+data/
+outputs/
+__pycache__/
+*.pyc
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*~
+.DS_Store

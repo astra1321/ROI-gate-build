@@ -1,0 +1,12 @@
+{
+  "name": "frame_diff_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "frame_diff_hls"
+  },
+  "previousBuildStatusMap": {}
+}

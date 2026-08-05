@@ -1,0 +1,12 @@
+{
+  "name": "resize_gray_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "resize_gray_hls"
+  },
+  "previousBuildStatusMap": {}
+}
