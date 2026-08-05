@@ -28,8 +28,8 @@ axis_frame_diff
     ↓ Difference + Motion Mask
 axis_ccl_roi_ddr
     ↓ Raw ROI Descriptor
-AXI DMA S2MM → PS DDR'''
-
+AXI DMA S2MM → PS DDR
+```
 파일 이름 구분
 각 컴포넌트의 파일은 다음 역할로 구분된다.
 파일 형식	역할
