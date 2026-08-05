@@ -119,6 +119,3 @@ scripts/                   HLS 검증/패키징 보조 스크립트
 
 영상 파일은 저장소에 포함하지 않는다. 검증에는 OpenCV `vtest.avi`를 사용했으며, 준비 방법은 [datasets/README.md](datasets/README.md)를 참고한다.
 
-## 라이선스
-
-별도 라이선스가 선언되지 않았다. 사용 및 배포 조건은 저장소 소유자와 협의해야 한다.
