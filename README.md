@@ -1,5 +1,4 @@
 # PYNQ-Z1 Motion ROI Gate Hardware Prototype
-![Uploading image.png…]()
 
 
 PYNQ-Z1의 ARM PS와 FPGA PL을 이용하여 영상에서 움직임 영역의 Raw ROI Descriptor를 생성하는 하드웨어 프로토타입이다. Vitis HLS로 작성한 네 개의 영상 처리 IP를 AXI4-Stream으로 직결했고, 실제 OpenCV `vtest.avi` 프레임을 입력하여 FPGA가 ROI 좌표를 생성하는 것까지 보드에서 검증했다.
