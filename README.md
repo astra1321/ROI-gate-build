@@ -13,7 +13,7 @@ FPGA에서 움직임 ROI 좌표를 생성해 후단 객체 검출의 입력 영�
 
 PYNQ-Z1의 ARM PS와 FPGA PL을 이용하여 영상에서 움직임 영역의 Raw ROI Descriptor를 생성하는 하드웨어 프로토타입이다. Vitis HLS로 작성한 네 개의 영상 처리 IP를 AXI4-Stream으로 직결했고, 실제 OpenCV `vtest.avi` 프레임을 입력하여 FPGA가 ROI 좌표를 생성하는 것까지 보드에서 검증했다.
 
-코드들은 hls 폴더에 있음..
+코드들은 hls 폴더에 있음
 
 ## 구현 범위
 
