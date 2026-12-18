@@ -1,0 +1,12 @@
+{
+  "name": "ccl_stream_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "axis_ccl_roi_stream"
+  },
+  "previousBuildStatusMap": {}
+}

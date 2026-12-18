@@ -1,0 +1,12 @@
+{
+  "name": "patch_lif_scout_12_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "patch_lif_scout_12_hls"
+  },
+  "previousBuildStatusMap": {}
+}

@@ -1,0 +1,12 @@
+{
+  "name": "roi_merge_top32_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "axis_roi_merge_top32"
+  },
+  "previousBuildStatusMap": {}
+}
