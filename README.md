@@ -1,4 +1,11 @@
-# PYNQ-Z1 Motion ROI Gate Hardware Prototype
+# Motion ROI Gate
+
+FPGA에서 움직임 ROI 좌표를 생성해 후단 객체 검출의 입력 영역을 좁히는 하드웨어 구현입니다.
+
+- **V2 · KR260** — Main과 MOG2를 병렬 처리하고 FPGA에서 ROI를 병합합니다. 4채널에서 각각 2,500프레임을 보드로 검증했습니다. [V2 구현 및 검증](v2/kr260/README.md)
+- **V1 · PYNQ-Z1** — 프레임 차분과 CCL을 이용한 단일 입력 ROI 프로토타입입니다. 구현과 검증 내용은 아래에서 시작합니다.
+
+## V1 · PYNQ-Z1 Motion ROI Gate Hardware Prototype
 ## 시스템 아키텍처
 
 ![PYNQ-Z1 Motion ROI Gate 하드웨어 아키텍처](docs/images/pynq-z1-motion-roi-gate-architecture.png)

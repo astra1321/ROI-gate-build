@@ -1,0 +1,12 @@
+{
+  "name": "mog2_640_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "axis_mog2_640"
+  },
+  "previousBuildStatusMap": {}
+}

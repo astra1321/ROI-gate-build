@@ -1,0 +1,12 @@
+{
+  "name": "tile_history_diff_12_nolif_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "tile_history_diff_12_nolif_hls"
+  },
+  "previousBuildStatusMap": {}
+}

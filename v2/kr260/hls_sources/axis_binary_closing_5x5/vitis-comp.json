@@ -1,0 +1,12 @@
+{
+  "name": "closing_5x5_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "closing_5x5_hls"
+  },
+  "previousBuildStatusMap": {}
+}
