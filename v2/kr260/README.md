@@ -2,6 +2,12 @@
 
 [V1 PYNQ-Z1 프로토타입](../../README.md)에서 발전시킨 KR260 구현입니다. FPGA가 움직임 영역의 ROI 좌표를 생성하고, 후단 객체 검출기는 그 좌표를 사용해 처리할 영상 영역을 좁힙니다.
 
+## 시스템 아키텍처
+
+[![KR260 V2 4채널 MOG2 모션 ROI 시스템 아키텍처](docs/images/kr260-v2-motion-roi-architecture.png)](docs/images/kr260-v2-motion-roi-architecture.png)
+
+## 프레임 데이터 흐름
+
 ```mermaid
 flowchart LR
     Y["DDR · 640×360 Y"] --> D["AXI DMA MM2S + AXIS Broadcasters"]
